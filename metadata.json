@@ -1,0 +1,8 @@
+
+{
+  "name": "BOTIMIN - Farmacia en Cusco",
+  "description": "Tienda online profesional para BOTIMIN, farmacia líder en Cusco, Perú. Especializada en medicamentos genéricos y de laboratorio con entrega a domicilio y atención vía WhatsApp.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
